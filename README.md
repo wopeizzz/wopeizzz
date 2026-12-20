@@ -2,7 +2,7 @@
 <p align="middle"><img src="https://komarev.com/ghpvc/?username=LoveIsTheGunAndPointItUp&label=Welcomee!&color6e4468**" alt="follower">
   
   <div align="left"> 
-     ${\Large\color#C0B2B2}\text{DNI if u under 13!}$
+     ${\Large}\color{#C0B2B2}\text{DNI if u under 13!}$
 
 <img width="977" height="236" alt="Screenshot 2026-12-12 113334" src="https://github.com/user-attachments/assets/fb41d74e-0a32-4418-a22d-ece4cd81bb45" />
 
