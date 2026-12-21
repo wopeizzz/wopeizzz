@@ -1,23 +1,9 @@
 <div align="center">
 <p align="middle"><img src="https://komarev.com/ghpvc/?username=LoveIsTheGunAndPointItUp&label=Welcomee!&color6e4468**" alt="follower">
   
-  <div align="left"> 
+ <img width="735" height="897" alt="ffe6f1655654bbf4c8508d56b8d3ebfc" src="https://github.com/user-attachments/assets/131de0c6-75b5-4832-89c9-3bbd4f7e8ac3" />
 
-<img width="977" height="236" alt="Screenshot 2026-12-12 113334" src="https://github.com/user-attachments/assets/fb41d74e-0a32-4418-a22d-ece4cd81bb45" />
-
-
-<img width="457" height="641" alt="Screenshot 2026-12-12 113728" src="https://github.com/user-attachments/assets/a6ee7a03-733e-4ce6-bc03-2b6ee0bcae4e" />  <img width="443" height="655" alt="Screenshot 2026-12-12 120419" src="https://github.com/user-attachments/assets/ace827b2-17cb-4f52-bc32-fd27ae3bae6d" />
-    ${\Large\color{#C0B2B2}\text{𝓘}\color{#A5878F}\text{'𝓶}\color{#896378}\text{  𝔂𝓸}\color{#6E4468}\text{𝓾𝓻}\color{#4B2A53}\text{    𝓰𝓻𝓮𝓪𝓽}\color{#271637}\text{𝓮𝓼𝓽}\color{#0C081C}\text{    𝓬𝓻𝓮𝓪𝓽𝓲𝓸𝓷.}}$
-
-
-<div align="center">
-
-<img width="900" height="202" alt="Screenshot 2026-12-12 120853" src="https://github.com/user-attachments/assets/e578fe58-6e45-4ea0-b658-6d61676edbc7" />
-
-<div align="center">
-
- 
-  
+   ${\color{#EFB0B2}\text{𝔀𝓱𝔂}\color{#D99DAB}\text{ 𝔂𝓸𝓾}\color{#C38AA2}\text{ 𝓬𝓱𝓸𝓸𝓼𝓮}\color{#AC7898}\text{ 𝓽𝓸}\color{#96678D}\text{𝓵𝓮𝓪𝓿𝓮}\color{#805680}\text{𝓶𝓮,}\color{#62466A}\text{𝓟𝓪𝓻𝓻𝓸𝓽?}}$
   
   
 
