@@ -4,7 +4,14 @@
   
  <img width="735" height="897" alt="ffe6f1655654bbf4c8508d56b8d3ebfc" src="https://github.com/user-attachments/assets/131de0c6-75b5-4832-89c9-3bbd4f7e8ac3" />
 
+ <details>
+   
+<summary style="display: inline-block; cursor: pointer;">${\color{#5B2952}\textsf{𝓬𝓵𝓲𝓬𝓴 𝓱𝓮𝓻𝓮 𝓯𝓸𝓻 𝓶𝓸𝓻𝓮 𝓲𝓷𝓯𝓸𝓻𝓶𝓪𝓽𝓲𝓸𝓷!!}}$</summary>
   
-  
+  <br>
+
+  𝟏. 𝓓𝓝𝓘 𝓲𝓯 𝓾 𝓾𝓷𝓭𝓮𝓻 𝟏𝟐 𝓪𝓷𝓭 𝓸𝓿𝓮𝓻 𝟐𝟎 
+𝟐. 𝓘 𝓶𝓪𝔂𝓫𝓮 𝓾𝓷𝓯𝓻𝓲𝓮𝓷𝓭 𝓾 𝓲𝓯 𝓾 𝓭𝓸𝓷𝓽 𝓲𝓷𝓽𝓮𝓻𝓪𝓬𝓽 𝓸𝓻 𝓸𝓯𝓯𝓵𝓲𝓷𝓮 𝓽𝓸𝓸 𝓶𝓾𝓬𝓱 ( 𝓼𝓸𝓻𝓻𝔂 𝓫𝓮𝓬𝓪𝓾𝓼𝓮 𝓲 𝓬𝓪𝓷'𝓽 𝓻𝓮𝓶𝓮𝓶𝓫𝓮𝓻 𝓽𝓸𝓸 𝓶𝓾𝓬𝓱 
+𝟑. 𝓜𝓾𝓵𝓲𝓽𝓲 𝓕𝓪𝓷𝓭𝓸𝓶 , 𝔂𝓸𝓾 𝓬𝓪𝓷 𝓼𝓮𝓮 𝓶𝓮 𝓲𝓷 𝓼𝓪𝓯𝓮 𝓸𝓻 𝓿𝓲𝓮𝓽𝓷𝓪𝓶𝓮𝓼𝓮 ( 𝓶𝓸𝓼𝓽𝓵𝔂 𝓯𝓸𝓻𝓼𝓪𝓴𝓮𝓷 𝓪𝓻𝓮𝓪)
 
 
