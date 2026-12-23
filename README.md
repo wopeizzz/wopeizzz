@@ -12,7 +12,7 @@
 
  <details>
    
-<summary style="display: inline-block; cursor: pointer;">${\color{#6D6794}\textsf{ᴄʟɪᴄᴋ ʜᴇʀᴇ ^ᴏ^!!}}$</summary>
+<summary style="display: inline-block; cursor: pointer;">${\color{#6D6794}\textsf{ᴄʟɪᴄᴋ ʜᴇʀᴇ !!}}$</summary>
   
   <br>
 
