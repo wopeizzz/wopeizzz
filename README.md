@@ -1,4 +1,4 @@
- <sup><sup><sup><sup><sup><sup><sup><sup><img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="90" align="middle"> <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu_corner_pastel_gradient.png" height="16" align="middle"></sup></sup></sup></sup>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="https://file.garden/akStvObSXmN6JcKv/Yuki_Isaac_ssspin.io_1796006643-ezgif.com-video-to-gif-converter.gif" width="350">
+ <sup><sup><sup><sup><sup><sup><sup><sup><img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="90" align="middle"> <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu_corner_pastel_gradient.png" height="16" align="middle"></sup></sup></sup></sup>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
 
 <div align="center">
   
