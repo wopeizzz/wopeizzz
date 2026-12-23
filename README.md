@@ -1,4 +1,7 @@
+ <sup><sup><sup><sup><sup><sup><sup><sup><img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="90" align="middle"> <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu_corner_pastel_gradient.png" height="16" align="middle"></sup></sup></sup></sup>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="https://file.garden/akStvObSXmN6JcKv/Yuki_Isaac_ssspin.io_1796006643-ezgif.com-video-to-gif-converter.gif" width="350">
+
 <div align="center">
+  
   
   ${\color{#EFB0B2}\text{𝔀𝓱𝔂}\color{#D99DAB}\text{  𝔂𝓸𝓾}\color{#C38AA2}\text{  𝓬𝓱𝓸𝓸𝓼𝓮}\color{#AC7898}\text{  𝓽𝓸}\color{#96678D}\text{  𝓵𝓮𝓪𝓿𝓮}\color{#805680}\text{  𝓶𝓮,}\color{#62466A}\text{ 𝓟𝓪𝓻𝓻𝓸𝓽?}}$
   
