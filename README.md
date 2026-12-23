@@ -1,4 +1,4 @@
- <sup><sup><sup><sup><sup><sup><sup><sup><img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="90" align="middle"> <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu_corner_pastel_gradient.png" height="16" align="middle"></sup></sup></sup></sup>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+ <sup><sup><sup><sup><sup><sup><sup><sup><img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="90" align="middle">
 
 <div align="center">
   
