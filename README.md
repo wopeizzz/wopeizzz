@@ -2,16 +2,19 @@
 
  
 <div align="center">
+ 
   <img width="502" height="41" alt="Screenshot 2026-12-23 213553" src="https://github.com/user-attachments/assets/e8e77b15-e105-4ba5-b334-1f4f4f0350f7" />
-
   
 <img width="396" height="216" alt="Screenshot 2026-12-24 174740" src="https://github.com/user-attachments/assets/1bf8678d-20e5-411d-89a6-c0a4272caf22" />
 
 ${\color{#424E71}\text{  ⊹₊  ʀᴇɪɴ  ⑅ ˳⸜ ⸜}\color{#424E71}\text{  .   . ⠀}\color{#424E71}\text{∿   17 ˎˊ˗⠀}}$
 
+<img width="396" height="122" alt="Screenshot 2026-12-24 175011" src="https://github.com/user-attachments/assets/04d503c7-4faf-4b5b-9fc0-89edc7fde967" />
+
 <img width="502" height="41" alt="Screenshot 2026-12-23 213553" src="https://github.com/user-attachments/assets/e8e77b15-e105-4ba5-b334-1f4f4f0350f7" />
 
-ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ 
+<img width="396" height="236" alt="Screenshot 2026-12-24 175026" src="https://github.com/user-attachments/assets/eaade97a-b2a7-49fb-9b43-b4f800db9600" />
+
 
  <details>
    
