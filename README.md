@@ -5,7 +5,9 @@
   <img width="502" height="41" alt="Screenshot 2026-12-23 213553" src="https://github.com/user-attachments/assets/e8e77b15-e105-4ba5-b334-1f4f4f0350f7" />
 
   
-  <img width="521" height="398" alt="Screenshot 2026-12-23 213008" src="https://github.com/user-attachments/assets/e927e565-d27f-45f0-b708-c61d2fc1f8a7" />
+<img width="396" height="216" alt="Screenshot 2026-12-24 174740" src="https://github.com/user-attachments/assets/1bf8678d-20e5-411d-89a6-c0a4272caf22" />
+
+${\color{#424E71}\texts{  ⊹₊  ʀᴇɪɴ  ⑅ ˳⸜ ⸜}\color{#424E71}\texts{∿   17 ˎˊ˗⠀}
 
 <img width="502" height="41" alt="Screenshot 2026-12-23 213553" src="https://github.com/user-attachments/assets/e8e77b15-e105-4ba5-b334-1f4f4f0350f7" />
 
