@@ -11,7 +11,7 @@
 
  <details>
    
-<summary style="display: inline-block; cursor: pointer;">${\color{#E66E7F}\textsf{ᴄʟɪᴄᴋ ʜᴇʀᴇ !!}}$</summary>
+<summary style="display: inline-block; cursor: pointer;">${\color{#E5CBD9}\textsf{ᴄʟɪᴄᴋ ʜᴇʀᴇ !!}}$</summary>
   
   <br>
 <div align="center">
