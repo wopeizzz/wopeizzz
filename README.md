@@ -6,7 +6,7 @@
  
 <br>
 
-<img width="477" height="281" alt="Screenshot 2026-12-27 111510" src="https://github.com/user-attachments/assets/7927e54e-5dff-43a7-a450-bdd830b340d6" />${\color{#869AAF}\texts{ꜱʜᴀᴅᴏᴡ ꜱᴜɢᴀʀ!!!}}$
+<img width="477" height="281" alt="Screenshot 2026-12-27 111510" src="https://github.com/user-attachments/assets/7927e54e-5dff-43a7-a450-bdd830b340d6" />${\color{#869AAF}{ꜱʜᴀᴅᴏᴡ ꜱᴜɢᴀʀ!!!}}$
 
 
  <details>
