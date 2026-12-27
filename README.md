@@ -3,7 +3,9 @@
 <div align="center">
  
  <img width="1127" height="377" alt="Screenshot 2026-12-27 105319" src="https://github.com/user-attachments/assets/8e111f2f-a6a5-4145-a147-5073ef2622cb" />
-
+ 
+<br>
+<img width="477" height="281" alt="Screenshot 2026-12-27 111510" src="https://github.com/user-attachments/assets/7927e54e-5dff-43a7-a450-bdd830b340d6" />${\color{#869AAF}\text{ꜱʜᴀᴅᴏᴡ ꜱᴜɢᴀʀ!!!}}$
 
 
  <details>
