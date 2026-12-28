@@ -1,6 +1,6 @@
 
  
-<div align="center">
+<div align="left">
  
 <img width="385" height="547" alt="Screenshot 2026-12-28 184902" src="https://github.com/user-attachments/assets/1c805508-4971-4d3b-9a84-e2cb2dd6c4de" />
 
