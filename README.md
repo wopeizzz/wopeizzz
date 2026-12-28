@@ -2,11 +2,14 @@
  
 <div align="center">
  
- <img width="1127" height="377" alt="Screenshot 2026-12-27 105319" src="https://github.com/user-attachments/assets/8e111f2f-a6a5-4145-a147-5073ef2622cb" />
+<img width="385" height="547" alt="Screenshot 2026-12-28 184902" src="https://github.com/user-attachments/assets/1c805508-4971-4d3b-9a84-e2cb2dd6c4de" />
+
  
 <br>
 
-<img width="477" height="281" alt="Screenshot 2026-12-27 111510" src="https://github.com/user-attachments/assets/7927e54e-5dff-43a7-a450-bdd830b340d6" />${\color{#869AAF}{ꜱʜᴀᴅᴏᴡ ꜱᴜɢᴀʀ!!!}}$
+<img width="346" height="356" alt="Screenshot 2026-12-28 185743" src="https://github.com/user-attachments/assets/526ee992-24de-4669-8c05-982b8cc32c96" /><img width="361" height="342" alt="Screenshot 2026-12-28 185750" src="https://github.com/user-attachments/assets/85bc4ab2-d74f-450a-9dcf-135e498094e7" />
+
+
 
 
  <details>
