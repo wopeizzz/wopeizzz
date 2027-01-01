@@ -3,8 +3,11 @@
 <div align="left">
  
 
-<img width="896" height="587" alt="Screenshot 2027-01-01 104558" src="https://github.com/user-attachments/assets/c86ac3eb-8a04-4aff-bb4f-a9c9b8472846" />
+<img width="867" height="517" alt="Screenshot 2027-01-01 110514" src="https://github.com/user-attachments/assets/bbdd2d58-0fc3-48e9-85ad-6cf5843a4482" />
 
+ <div align="right">
+
+  ${\color{#985b92}\texts{ Egg, why sea is glowing up,... }}$
 
  <div align="center">
 <br>
