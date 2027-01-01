@@ -7,7 +7,7 @@
 
  <div align="right">
 
-  ${\color{#985b92}\texts{ Egg, why sea is glowing up,... }}$
+  ${\color{#985b92}\text{ Egg, why sea is glowing up,... }}$
 
  <div align="center">
 <br>
